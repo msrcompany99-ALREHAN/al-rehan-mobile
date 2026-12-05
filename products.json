@@ -1,0 +1,46 @@
+[
+  {
+    "id": "iphone-18-pro-max-256",
+    "name": "iPhone 18 Pro Max 256GB",
+    "model": "iPhone 18 Pro Max",
+    "storage": "256GB",
+    "price_aed": 5250,
+    "category": "Apple iPhone",
+    "availability": "In Stock",
+    "image": "assets/uploads/iphone-18-pro-max-burgundy-reference.webp",
+    "image_note": "User-provided burgundy iPhone 18 Pro Max reference image"
+  },
+  {
+    "id": "iphone-18-pro-max-512",
+    "name": "iPhone 18 Pro Max 512GB",
+    "model": "iPhone 18 Pro Max",
+    "storage": "512GB",
+    "price_aed": 6100,
+    "category": "Apple iPhone",
+    "availability": "In Stock",
+    "image": "assets/uploads/iphone-18-pro-max-burgundy-reference.webp",
+    "image_note": "User-provided burgundy iPhone 18 Pro Max reference image"
+  },
+  {
+    "id": "iphone-18-pro-256",
+    "name": "iPhone 18 Pro 256GB",
+    "model": "iPhone 18 Pro",
+    "storage": "256GB",
+    "price_aed": 4900,
+    "category": "Apple iPhone",
+    "availability": "In Stock",
+    "image": "assets/phone-placeholder.svg",
+    "image_note": "Replace with actual iPhone 18 Pro product photo"
+  },
+  {
+    "id": "iphone-18-pro-512",
+    "name": "iPhone 18 Pro 512GB",
+    "model": "iPhone 18 Pro",
+    "storage": "512GB",
+    "price_aed": 5850,
+    "category": "Apple iPhone",
+    "availability": "In Stock",
+    "image": "assets/phone-placeholder.svg",
+    "image_note": "Replace with actual iPhone 18 Pro product photo"
+  }
+]
