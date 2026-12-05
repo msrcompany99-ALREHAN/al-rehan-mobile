@@ -6,7 +6,7 @@
     "price_aed": 5250,
     "category": "Apple iPhone",
     "availability": "In Stock",
-    "image": "assets/uploads/iphone-18-pro-max-burgundy-reference.webp"
+    "image": "iphone-18-pro-max-burgundy-reference.webp"
   },
   {
     "name": "iPhone 18 Pro Max 512GB",
@@ -15,7 +15,7 @@
     "price_aed": 6100,
     "category": "Apple iPhone",
     "availability": "In Stock",
-    "image": "assets/uploads/iphone-18-pro-max-burgundy-reference.webp"
+    "image": "iphone-18-pro-max-burgundy-reference.webp"
   },
   {
     "name": "iPhone 18 Pro 256GB",
